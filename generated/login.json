@@ -1,0 +1,46 @@
+[
+  {
+    "id": "TC-LOGIN-01",
+    "title": "Happy path completes the story",
+    "type": "positive",
+    "steps": [
+      "Open the screen described in the story",
+      "Carry out the main action with valid data",
+      "Read the outcome on the screen"
+    ],
+    "expected": "The outcome named in the story is visible and no error is shown."
+  },
+  {
+    "id": "TC-LOGIN-02",
+    "title": "Blank password is rejected",
+    "type": "negative",
+    "steps": [
+      "Open the login form",
+      "Enter a valid email and leave the password empty",
+      "Submit the form"
+    ],
+    "expected": "The user stays on the login form and is told the password is required."
+  },
+  {
+    "id": "TC-LOGIN-03",
+    "title": "Wrong password is rejected",
+    "type": "negative",
+    "steps": [
+      "Open the login form",
+      "Enter a valid email and a password that is not the account password",
+      "Submit the form"
+    ],
+    "expected": "The user stays on the login form and is not shown the account."
+  },
+  {
+    "id": "TC-LOGIN-04",
+    "title": "Empty email is rejected",
+    "type": "negative",
+    "steps": [
+      "Open the form",
+      "Leave the email empty and fill the other required fields",
+      "Submit the form"
+    ],
+    "expected": "The form does not submit and the email field is marked required."
+  }
+]

@@ -1,0 +1,5 @@
+As a shopper I want to log in with my email and password
+so that I can see my account.
+
+The password is required. A wrong password must stay on the login page.
+An empty email must not be accepted.

@@ -1,0 +1,6 @@
+As a shopper I want to search the catalogue and checkout
+with a quantity of items so that I can place an order.
+
+Search with no match should show an empty state.
+Checkout must block a missing postal code.
+Quantity zero is not a valid order line.

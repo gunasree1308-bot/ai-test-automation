@@ -1,0 +1,57 @@
+[
+  {
+    "id": "TC-CHECKOUT-01",
+    "title": "Happy path completes the story",
+    "type": "positive",
+    "steps": [
+      "Open the screen described in the story",
+      "Carry out the main action with valid data",
+      "Read the outcome on the screen"
+    ],
+    "expected": "The outcome named in the story is visible and no error is shown."
+  },
+  {
+    "id": "TC-CHECKOUT-02",
+    "title": "Search with no match shows an empty state",
+    "type": "negative",
+    "steps": [
+      "Open the catalogue",
+      "Search for a phrase that matches nothing",
+      "Read the results area"
+    ],
+    "expected": "The results area says nothing matched and the page stays usable."
+  },
+  {
+    "id": "TC-CHECKOUT-03",
+    "title": "Blank search does not break the page",
+    "type": "boundary",
+    "steps": [
+      "Open the catalogue",
+      "Submit the search box with no text",
+      "Read the catalogue"
+    ],
+    "expected": "The catalogue stays on screen. No error banner is shown."
+  },
+  {
+    "id": "TC-CHECKOUT-04",
+    "title": "Quantity of zero is rejected",
+    "type": "boundary",
+    "steps": [
+      "Open an order line",
+      "Set the quantity to 0",
+      "Try to continue"
+    ],
+    "expected": "The line is not accepted. The shopper is told the quantity must be at least 1."
+  },
+  {
+    "id": "TC-CHECKOUT-05",
+    "title": "Checkout blocks a missing required field",
+    "type": "negative",
+    "steps": [
+      "Add a valid item and open checkout",
+      "Leave one required field empty",
+      "Continue"
+    ],
+    "expected": "Checkout does not finish. The empty field is named in the error."
+  }
+]
